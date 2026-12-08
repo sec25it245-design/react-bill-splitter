@@ -1,6 +1,6 @@
 import { useEffect, useState } from "react";
 
-const API = "http://localhost:5000/api/bills";
+const API = "https://react-bill-splitter.onrender.com/api/bills";
 
 export default function History({ bill, tip, people }) {
   const [list, setList] = useState([]);
