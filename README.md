@@ -1,26 +1,88 @@
-1. Tip & Bill Split Calculator
+1. Tip & Bill Splitter
 
-A React app to calculate the tip, total bill and the amount each person should pay.
+A full-stack web application built using React, Node.js, Express.js, and MongoDB.
 
-2.Live Demo
-https://react-bill-splitter-sage.vercel.app
+2. Live Demo
 
-3. Features
-- Inputs for bill amount, tip percentage and number of people
-- Preset tip buttons (5%, 10%, 15%) and custom tip
-- Results update while typing
-- Amounts in Indian rupees with two decimal places
-- Error message for negative amounts or invalid people count
-- Reset button
+Website: https://react-bill-splitter-4bpt.vercel.app/
 
-4. Technologies
-React, Vite, JavaScript, CSS
+3.Features
 
-5. Setup
-    git clone https://github.com/sec25it245-design/react-bill-splitter.git
-    cd react-bill-splitter
-    npm install
-    npm run dev
+- Bill amount calculation
+- Tip percentage selection
+- Custom tip calculation
+- Split bill among multiple people
+- Calculate individual payment
+- Save bill details
+- View bill history
+- Delete saved bills
+- Reset calculator
 
-6. Screenshot
-<img width="1920" height="1080" alt="Screenshot (3)" src="https://github.com/user-attachments/assets/30049515-6a0a-47aa-8967-8b2da57a2b6f" />
+4.Technologies Used
+
+Frontend: React.js, Vite, HTML, CSS, JavaScript
+
+Backend: Node.js, Express.js
+
+Database: MongoDB Atlas
+
+Deployment: Vercel and Render
+
+
+5. Project Structure
+
+react-project/
+├── backend/
+│   ├── server.js
+│   └── package.json
+├── bill-splitter/
+│   ├── src/
+│   │   ├── App.jsx
+│   │   ├── History.jsx
+│   │   └── index.css
+│   └── package.json
+├── .gitignore
+└── README.md
+
+6. Installation
+
+Clone Repository
+
+git clone https://github.com/sec25it245-design/react-bill-splitter.git
+
+Backend Setup
+
+cd backend
+npm install
+npm start
+
+Configure your MongoDB connection using a private ".env" file.
+
+Frontend Setup
+
+cd bill-splitter
+npm install
+npm run dev
+
+7. API Endpoints
+
+Method| Endpoint| Description
+POST| "/api/bills"| Save bill
+GET| "/api/bills"| View history
+DELETE| "/api/bills/:id"| Delete bill
+
+8.Deployment
+
+- Frontend: Vercel
+- Backend: Render
+- Database: MongoDB Atlas
+
+9. Developer
+
+Vijay Babu M
+
+B.Tech – Information Technology
+
+---
+
+⭐ Thank you for visiting my project!
