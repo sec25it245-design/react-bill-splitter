@@ -4,7 +4,7 @@ A full-stack web application built using React, Node.js, Express.js, and MongoDB
 
 2. Live Demo
 
-Website: react-bill-splitter-eap2.vercel.app
+Website:  react-bill-splitter-eap2.vercel.app
 
 3.Features
 
