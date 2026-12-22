@@ -1,12 +1,13 @@
-1. Tip & Bill Splitter
 
-A full-stack web application built using React, Node.js, Express.js, and MongoDB.
+💰 Tip & Bill Splitter
 
-2. Live Demo
+A full-stack web application built using React, Node.js, Express.js, and MongoDB to calculate bills, manage tips, and split payments among multiple people.
 
-Website:  react-bill-splitter-eap2.vercel.app
+🌐 Live Demo
 
-3.Features
+🔗 Website: https://react-bill-splitter-4bpt.vercel.app/
+
+✨ Features
 
 - Bill amount calculation
 - Tip percentage selection
@@ -18,18 +19,14 @@ Website:  react-bill-splitter-eap2.vercel.app
 - Delete saved bills
 - Reset calculator
 
-4.Technologies Used
+🛠️ Technologies Used
 
-Frontend: React.js, Vite, HTML, CSS, JavaScript
+- Frontend: React.js, Vite, HTML, CSS, JavaScript
+- Backend: Node.js, Express.js
+- Database: MongoDB Atlas
+- Deployment: Vercel and Render
 
-Backend: Node.js, Express.js
-
-Database: MongoDB Atlas
-
-Deployment: Vercel and Render
-
-
-5. Project Structure
+📂 Project Structure
 
 react-project/
 ├── backend/
@@ -44,13 +41,13 @@ react-project/
 ├── .gitignore
 └── README.md
 
-6. Installation
+⚙️ Installation
 
-Clone Repository
+1. Clone Repository
 
 git clone https://github.com/sec25it245-design/react-bill-splitter.git
 
-Backend Setup
+2. Backend Setup
 
 cd backend
 npm install
@@ -58,30 +55,34 @@ npm start
 
 Configure your MongoDB connection using a private ".env" file.
 
-Frontend Setup
+3. Frontend Setup
 
 cd bill-splitter
 npm install
 npm run dev
 
-7. API Endpoints
+🔗 API Endpoints
 
 Method| Endpoint| Description
 POST| "/api/bills"| Save bill
 GET| "/api/bills"| View history
 DELETE| "/api/bills/:id"| Delete bill
 
-8.Deployment
+🚀 Deployment
 
 - Frontend: Vercel
 - Backend: Render
 - Database: MongoDB Atlas
 
-9. Developer
+👨‍💻 Developer
 
 Vijay Babu M
 
 B.Tech – Information Technology
+
+🌍 Project Link
+
+🔗 https://react-bill-splitter-4bpt.vercel.app/
 
 ---
 
